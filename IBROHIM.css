@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    max-width: 1200px;
+margin: auto;
+display: flex;
+justify-content: center;
+gap: 40px;
+padding-top: 50px;
+}
+.p{
+border-radius: 20px;
+background-color: #24AB70;
+width: 70px;
+height: 40px;
+position: relative;
+left: 300px;
+bottom: 10px;
+
+}
