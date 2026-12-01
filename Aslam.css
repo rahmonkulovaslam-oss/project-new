@@ -1,0 +1,22 @@
+.cont{
+    display: flex;
+    gap: 400px;
+    justify-content: center;
+}
+.cont1{
+    display: flex;
+    gap: 50px;
+}
+.header{
+    max-width: 1300px;
+    margin: auto;
+}
+.section1{
+    max-width: 1300px;
+    margin: auto;
+}
+.section1{
+    display: flex;
+    justify-content: space-between;
+
+}
