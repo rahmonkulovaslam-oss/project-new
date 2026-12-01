@@ -20,3 +20,38 @@ left: 300px;
 bottom: 10px;
 
 }
+.div1{
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    gap: 50px;
+    margin: 100px 40px;
+}
+.border{
+ border-radius: 2px;
+ background-color: white;
+ width: 300px;
+ height: 200px;
+position: relative;
+bottom: 40px;
+margin-left: -100px;
+box-shadow: 0px 5px 20px rgb(0,0,0,0.20);
+}
+.img{
+    border-left: 2px solid grey;
+    padding-left: 30px;
+}
+.chap{
+    margin-left: 80px;
+}
+.rost{
+    line-height: 2;
+    margin-top: 50px;
+}
+.bordercha{
+border-radius: 20px;
+height: 40px;
+width: 200px;
+background-color: #24AB70;
+margin: 50px 180px;
+}
