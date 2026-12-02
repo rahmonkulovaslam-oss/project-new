@@ -146,7 +146,7 @@
 }.section6{
     max-width: 1300px;
     margin: auto;
-    margin-top: 200px;
+    margin-top: 150px;
 }
 .grin1{
     margin-top: -480px;margin-left: 830px;
@@ -164,4 +164,20 @@
     margin-top: 80px;
     margin-left: 50px;
     
+}
+.section7{
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+    margin-top: 180px;
+    display: flex;
+    justify-content: space-around;
+
+}
+.inst{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+    margin-left: -80px;
+    margin-top: 30px;
 }
