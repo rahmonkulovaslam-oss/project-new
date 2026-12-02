@@ -21,11 +21,11 @@ bottom: 10px;
 
 }
 .div1{
-    display: flex;
     max-width: 1200px;
     margin: auto;
+    display: flex;
     gap: 50px;
-    margin: 100px 40px;
+   padding-top: 50px;
 }
 .border{
  border-radius: 2px;
@@ -41,12 +41,24 @@ box-shadow: 0px 5px 20px rgb(0,0,0,0.20);
     border-left: 2px solid grey;
     padding-left: 30px;
 }
+.div2{
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 100px;
+}
 .chap{
+    
+  
     margin-left: 80px;
 }
 .rost{
+    
     line-height: 2;
     margin-top: 50px;
+}
+.rosts{
+      line-height: 2;
+    margin-top: 170px;
 }
 .bordercha{
 border-radius: 20px;
@@ -69,7 +81,7 @@ margin: 50px 180px;
     max-width: 1200px;
     margin: auto;
     display: flex;
-    padding-top: 200px;
+    padding-top: 250px;
    
 }
 .chap{
@@ -96,4 +108,67 @@ line-height: 2;
     height: 420px;
     background-color: #F4FBF8;
    
+}
+.box11{
+    border: 2px solid grey;
+    border-radius: 2px ;
+    width: 500px;
+    height: 150px;
+}
+.box12{
+    height: 50px;
+    margin-top: 10px;
+}
+.div4{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 200px;
+}
+.div5{
+    max-width: 1200px;
+    margin: auto;
+    
+    background-color: #E9F7F1;
+    display: flex;
+    height: 400px;
+    position: relative;
+    top: 200px;
+    justify-content: space-between;
+    width: 1000px;
+}
+
+.chap22{
+   margin: 0px -18px;
+}
+.rost22{
+    position: relative;
+    right: 70px;
+    margin-top: 100px;
+}
+.borz{
+    width: 100px;
+    height: 40px;
+    margin-left: -0px;
+}
+.map{
+    max-width: 1200px;
+margin: auto;
+margin-top: 400px;
+}
+.oxir{
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.chapoxir{
+    margin-left: 200px;
+    margin-top: 50px;
+}
+.sentr{
+    display: flex;
+    gap: 100px;
 }
