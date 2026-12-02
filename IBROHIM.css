@@ -55,3 +55,13 @@ width: 200px;
 background-color: #24AB70;
 margin: 50px 180px;
 }
+.box{
+    line-height: 2;
+    margin-top: 100px;
+}
+.borders{
+    border-radius: 18px;
+    width: 350px;
+    height: 400px;
+    background-color: #FAFAFA;
+}
