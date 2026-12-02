@@ -7,6 +7,7 @@
     display: flex;
     justify-content: space-between;
     gap: 50px;
+    margin-left: 350px;
 }
 .header{
     max-width: 1300px;
@@ -27,6 +28,32 @@
     justify-content: space-between;
     /* align-items: center; */
 
+}
+.krugl{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    right: 130px;
+    top: 110px;
+    background-color: white;
+    box-shadow: 1px 1px 3px gray;
+}
+.krugl1{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+   background-color: white;
+    text-align: center;
+    padding: 10px;
+    
+    position: relative;
+    left: 450px;
+    top: 160px;
+    box-shadow: 1px 1px 3px gray;
 }
 .img1{
     margin-top: 20px;
@@ -135,7 +162,7 @@
     height: 400px;
     border-radius: 16px;
     display: flex;
-    gap: 50px;
+    justify-content: space-between;
    
     background-color: #FAFAFA;
 }
