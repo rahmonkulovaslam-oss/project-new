@@ -39,7 +39,7 @@
     gap: 10px;
 }
 .p{
-    border-left: 2px solid rgb(108, 108, 108);
+    border-left: 2px solid rgb(181, 181, 181);
 }
 .room{
     width: 85%;
@@ -64,6 +64,7 @@
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
+    align-items: end;
 }
 .dan1{
     width: 31.6%;
@@ -82,5 +83,32 @@
     padding-left: 20px;
 }
 .left{
-    border-left: 2px solid gray;
+    border-left: 2px solid rgb(195, 195, 195);
+}
+.section3{
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+
+}
+.priv{
+    width: 180px;
+    height: 180px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 3px rgb(193, 193, 193);
+    text-align: center;padding: 10px;
+    
+}
+.free{
+    display: flex;
+    gap: 15px;
+}
+
+.free1{
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
 }
